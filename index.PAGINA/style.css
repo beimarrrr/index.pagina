@@ -1,0 +1,90 @@
+html, boby{
+    margin: 0;
+    border: 0;
+}
+
+header{
+    text-align: center;
+    background: linear-gradient(rgba(0,0,0, 0.4),rgba(0,0,0, 0.4)), url(perros.webp);
+    padding: 30px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    
+}
+
+header h1{
+    color: white;
+    font-size: 50px;
+    text-decoration: dotted;
+   
+}
+
+nav{
+    background-color: rgb(247, 244, 150);
+     display: flex;
+     flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    padding: 2px ;
+ 
+
+}
+
+nav a{
+    padding: 5px 50px;
+    background-color: rgb(247, 216, 112);
+    text-decoration: none;
+    color: white;
+    margin: 10px;
+    border-radius: 30px;
+}
+main {
+  padding: 20px;
+}
+
+section.texto{
+    background-color: rgb(250, 229, 144);
+    border-radius: 30px;
+    padding: 20px;
+}
+.btn {
+  background-color: #007BFF;
+  color: white;
+  border: none;
+  border-radius: 20px;
+  cursor: pointer;
+  }
+
+
+
+.cajas{
+ display: flex;
+ gap: 20px;
+
+}
+.caja {
+  flex: 1;
+  background-color: #e7efac;
+  padding: 30px;
+  border-radius: 30px;
+  box-shadow: 0 2px 4px rgba(31, 2, 2, 0.2);
+  text-align: center;
+}
+
+
+.caja img {
+  max-width: 130%;
+  border-radius: 12px;
+}
+
+footer{
+  background: linear-gradient(rgba(0,0,0, 0.4),rgba(0,0,0, 0.4)), url(perros.webp);
+  color: white;
+  text-align: center;
+  padding: 10px;
+  font-size: 14px;
+  }
+
+
+
